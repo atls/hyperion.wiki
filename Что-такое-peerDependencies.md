@@ -205,7 +205,7 @@ Invariant Violation: [React Intl] Could not find required intl object. <IntlProv
 Еще их можно использовать как регламент для вашей либы. То есть если ваша либа совместима с реактом версии 16, в peerDependencies это можно указать так:
 
 ```javascript
-peerDependencies:
+"peerDependencies" :
    "react": "16"
 ```
 
