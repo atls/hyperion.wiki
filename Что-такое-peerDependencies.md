@@ -120,7 +120,7 @@ const HistoryPage = () => {
 |_ react-intl
 ```
 
-Пояснение: у каждого воркспейса свой инстанс(он же экземпляр) пакета `react-intl`. Чем это чревато:
+Пояснение: у каждого воркспейса своя копия пакета `react-intl`. Чем это чревато:
 
 - У каждого воркспейса будет свой собственный "мир", в котором существует свой `IntlProvider` и не существует `IntlProvider` который мы уже инициализировали в `@dashboard/app`
 - `useIntl` будет знать о существовании только своего `IntlProvider`, который, как известно, нигде не используется
@@ -196,7 +196,7 @@ Invariant Violation: [React Intl] Could not find required intl object. <IntlProv
 @dashboard/history
 ```
 
-Да, `react-intl` просто отсутствует как инстанс в index и history, а peerDependencies говорит, что нужно использовать **родительский** инстанс `react-intl` (в нашем случае это тот, что в `@dashboard/app`)
+Да, `react-intl` просто отсутствует как "копия" в index и history, а peerDependencies говорит, что нужно использовать **родительский** инстанс `react-intl` (в нашем случае это тот, что в `@dashboard/app`)
 
 И...все, в целом это вся суть peerDependencies.
 
