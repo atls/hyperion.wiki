@@ -196,7 +196,7 @@ Invariant Violation: [React Intl] Could not find required intl object. <IntlProv
 @dashboard/history
 ```
 
-Да, `react-intl` просто отсутствует как "копия" в index и history, а peerDependencies говорит, что нужно использовать **родительский** инстанс `react-intl` (в нашем случае это тот, что в `@dashboard/app`)
+Да, `react-intl` просто отсутствует как "копия" в index и history, а peerDependencies говорит, что нужно использовать **родительскую** копию `react-intl` (в нашем случае это тот, что в `@dashboard/app`)
 
 И...все, в целом это вся суть peerDependencies.
 
