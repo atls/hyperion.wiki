@@ -139,7 +139,7 @@ Invariant Violation: [React Intl] Could not find required intl object. <IntlProv
 
 ### Наконец, решение - peerDependencies
 
-Получается наша проблема свелась к тому, что нам нужно сообщить воркспейсам `@dashboard/index`, `@dashboard/history` о том, что существует  `react-intl` в  `@dashboard/app`, и `uesIntl` нужно брать именно оттуда, чтобы получать тот самый объект `intl`, а не создавать свой
+Получается наша проблема свелась к тому, что нам нужно сообщить воркспейсам `@dashboard/index`, `@dashboard/history` о том, что существует  `react-intl` в  `@dashboard/app`, и `useIntl` нужно брать именно оттуда, чтобы получать тот самый объект `intl`, а не создавать свой
 
 Для этого воспользуемся peerDependencies, и пекеджи у воркспейсов выглядят теперь так:
 
