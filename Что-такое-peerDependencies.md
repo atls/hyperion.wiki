@@ -240,7 +240,7 @@ Invariant Violation: [React Intl] Could not find required intl object. <IntlProv
 
 То есть наш фрагмент будет обращаться к экземпляру `react-intl` в котором нету провайдера и который не знает о наших локалях, которые мы описывали в рендерер энтрипоинте
 
-**Ииии "внезапно": peerDependencies:**
+**Попробуем peerDependencies:**
 
 Давайте теперь добавим пиры и посмотрим что произойдет:
 
